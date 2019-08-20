@@ -123,7 +123,7 @@ mysql> grant replication slave on *.* to repluser@"%" identified by "123456";
 mysql> flush privileges;
 ```
 
----
+
 # 主从配置
 ### 1. 配置从库
 ```
